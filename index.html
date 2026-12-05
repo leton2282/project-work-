@@ -3,7 +3,6 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Портфоліо Костюка Дениса">
     <title>Портфоліо — Костюк Денис</title>
     <style>
         :root {
@@ -24,7 +23,7 @@
             min-height: 100vh;
             display: flex;
             flex-direction: column;
-            font-family: Arial, Helvetica, sans-serif;
+            font-family: Arial, sans-serif;
             background: var(--background);
             color: var(--text);
         }
@@ -33,7 +32,6 @@
             position: absolute;
             left: 1rem;
             top: -4rem;
-            z-index: 100;
             padding: 0.75rem 1rem;
             background: var(--surface);
             color: var(--primary);
@@ -46,7 +44,7 @@
         header,
         footer {
             background: var(--primary);
-            color: #ffffff;
+            color: #fff;
             text-align: center;
         }
 
@@ -121,8 +119,6 @@
             width: 100%;
             max-width: 240px;
             height: auto;
-            aspect-ratio: 3 / 4;
-            object-fit: cover;
             display: block;
             margin: 0 auto;
             border: 2px solid var(--primary);
@@ -150,5 +146,66 @@
         @media (max-width: 600px) {
             nav a {
                 display: block;
-                margin:*
-
+                margin: 0.5rem 0;
+            }
+
+            .profile {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a class="skip-link" href="#main">Перейти до основного вмісту</a>
+
+    <header>
+        <h1>Portfolio</h1>
+    </header>
+
+    <main id="main">
+        <nav aria-label="Основна навігація">
+            <a href="#main">Головна</a>
+            <a href="#projects">Проєкти</a>
+            <a href="#contacts">Контакти</a>
+        </nav>
+
+        <blockquote>
+            «Щоб жити щасливо, треба жити таємно».
+        </blockquote>
+
+        <section class="profile" aria-labelledby="about-heading">
+            <div class="photo">
+                <img
+                    src="IMG_2340.PNG"
+                    alt="Портрет Дениса Костюка"
+                    width="240"
+                    height="320"
+                >
+            </div>
+
+            <div class="information">
+                <h2 id="about-heading">Інформація</h2>
+                <ul class="info-list">
+                    <li>Ім’я: Костюк Денис</li>
+                    <li>Дата народження: 25.12.2009</li>
+                    <li>Місце навчання: Ніжинський міський ліцей</li>
+                    <li>Клас: 2 природничий</li>
+                    <li>Інтереси: Спорт, вивчення іноземних мов</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contacts">
+        © 2026 Костюк Денис
+    </footer>
+</body>
+</html>
