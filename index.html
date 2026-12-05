@@ -3,138 +3,214 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
+    <title>Портфоліо — Костюк Денис</title>
     <style>
+        :root {
+            color-scheme: light;
+            --primary: #1e3a5f;
+            --accent: #2563eb;
+            --background: #eef2f6;
+            --surface: #ffffff;
+            --text: #1e293b;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
         body {
-            font-family: Arial, sans-serif;
             margin: 0;
-            background-color: #eef2f6;
-            color: #1e293b;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            font-family: Arial, sans-serif;
+            background: var(--background);
+            color: var(--text);
         }
-        header {
-            background-color: #1e3a5f;
-            color: #ffffff;
+
+        .skip-link {
+            position: absolute;
+            left: 1rem;
+            top: -4rem;
+            padding: 0.75rem 1rem;
+            background: var(--surface);
+            color: var(--primary);
+        }
+
+        .skip-link:focus {
+            top: 1rem;
+        }
+
+        header,
+        footer {
+            background: var(--primary);
+            color: #fff;
             text-align: center;
-            font-size: 24px;
-            font-weight: bold;
-            padding: 20px 15px;
         }
-        .container {
-            max-width: 900px;
-            margin: 25px auto;
-            padding: 0 15px;
+
+        header {
+            padding: 1.25rem 1rem;
         }
+
+        header h1 {
+            margin: 0;
+            font-size: clamp(1.5rem, 5vw, 2rem);
+        }
+
+        main {
+            width: min(900px, calc(100% - 2rem));
+            margin: 1.5rem auto;
+            flex: 1;
+        }
+
         nav {
-            background-color: #ffffff;
-            padding: 12px 16px;
+            padding: 0.75rem 1rem;
+            margin-bottom: 1rem;
             border: 1px solid #cbd5e1;
-            border-radius: 8px;
-            margin-bottom: 16px;
+            border-radius: 0.5rem;
+            background: var(--surface);
         }
+
         nav a {
-            color: #1e3a5f;
-            text-decoration: none;
+            display: inline-block;
+            margin-right: 1.25rem;
+            color: var(--primary);
             font-weight: bold;
-            margin-right: 20px;
+            text-decoration: none;
         }
-        nav a:hover {
-            color: #2563eb;
+
+        nav a:hover,
+        nav a:focus-visible {
+            color: var(--accent);
             text-decoration: underline;
         }
-        .quote {
-            background-color: #dbeafe;
-            color: #1e3a5f;
+
+        blockquote {
+            margin: 0 0 1.25rem;
+            padding: 0.75rem 1rem;
+            border: 1px solid #93c5fd;
+            border-radius: 0.5rem;
+            background: #dbeafe;
+            color: var(--primary);
             text-align: center;
             font-style: italic;
-            padding: 12px 16px;
-            border: 1px solid #93c5fd;
-            border-radius: 8px;
-            margin-bottom: 20px;
         }
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            background-color: #ffffff;
-            border-radius: 8px;
+
+        .profile {
+            display: grid;
+            grid-template-columns: minmax(220px, 35%) 1fr;
             overflow: hidden;
-        }
-        td {
             border: 1px solid #cbd5e1;
-            vertical-align: top;
-            padding: 16px;
+            border-radius: 0.5rem;
+            background: var(--surface);
         }
-        .photo-cell {
-            width: 35%;
+
+        .photo,
+        .information {
+            padding: 1rem;
+        }
+
+        .photo {
+            background: #f8fafc;
             text-align: center;
-            background-color: #f8fafc;
         }
-        .photo-cell img {
+
+        .photo img {
             width: 100%;
             max-width: 240px;
             height: auto;
             display: block;
             margin: 0 auto;
-            padding: 5px;
-            background-color: #ffffff;
-            border: 2px solid #1e3a5f;
-            border-radius: 10px;
+            border: 2px solid var(--primary);
+            border-radius: 0.625rem;
             box-shadow: 0 4px 12px rgba(15, 23, 42, 0.12);
         }
+
+        .photo h2,
+        .information h2 {
+            margin-top: 0;
+        }
+
         .info-list {
-            list-style: none;
-            margin: 10px 0 0 0;
-            padding: 0;
+            margin: 0.75rem 0 0;
+            padding-left: 1.25rem;
             line-height: 1.7;
         }
+
         footer {
-            background-color: #1e3a5f;
-            color: #e2e8f0;
-            text-align: center;
-            font-size: 14px;
-            padding: 16px 15px;
-            margin-top: 30px;
+            margin-top: 2rem;
+            padding: 1rem;
+            font-size: 0.875rem;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: block;
+                margin: 0.5rem 0;
+            }
+
+            .profile {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto;
+            }
         }
     </style>
 </head>
 <body>
+    <a class="skip-link" href="#main">Перейти до основного вмісту</a>
 
     <header>
-        Portfolio
+        <h1>Portfolio</h1>
     </header>
 
-    <div class="container">
-        <nav>
-            <a href="#main">Main</a>
-            <a href="#projects">Projects</a>
-            <a href="#contacts">Contacts</a>
+    <main id="main">
+        <nav aria-label="Основна навігація">
+            <a href="#main">Головна</a>
+            <a href="#projects">Проєкти</a>
+            <a href="#contacts">Контакти</a>
         </nav>
 
-        <div class="quote">
-            "Щоб жити щасливо, треба жити таємно."
-        </div>
+        <blockquote>
+            «Щоб жити щасливо, треба жити таємно».
+        </blockquote>
 
-        <table id="main">
-            <tr>
-                <td class="photo-cell">
-                    <img src="IMG_2340.PNG" alt="Моє фото">
-                </td>
-                <td>
-                    <b>Інформація:</b>
-                    <ol class="info-list">
-                        <li>Ім'я: Костюк Денис</li>
-                        <li>Дата народження: 25.12.2009</li>
-                        <li>Місце навчання: Ніжинський міський ліцей</li>
-                        <li>Клас: 11</li>
-                        <li>Інтереси: Спорт, вивчення іноземних мов</li>
-                    </ol>
-                </td>
-            </tr>
-        </table>
-    </div>
+        <section class="profile" aria-labelledby="about-heading">
+            <div class="photo">
+                <img
+                    src="IMG_2340.PNG"
+                    alt="Портрет Дениса Костюка"
+                    width="240"
+                    height="320"
+                >
+            </div>
+
+            <div class="information">
+                <h2 id="about-heading">Інформація</h2>
+                <ul class="info-list">
+                    <li>Ім’я: Костюк Денис</li>
+                    <li>Дата народження: 25.12.2009</li>
+                    <li>Місце навчання: Ніжинський міський ліцей</li>
+                    <li>Клас: 11</li>
+                    <li>Інтереси: Спорт, вивчення іноземних мов</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="projects" aria-labelledby="projects-heading">
+            <h2 id="projects-heading">Проєкти</h2>
+            <p>Тут можна додати посилання на роботу та проєкти.</p>
+        </section>
+    </main>
 
     <footer id="contacts">
-        2026 owner
+        © 2026 Костюк Денис
     </footer>
-
 </body>
 </html>
