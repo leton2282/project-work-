@@ -2,15 +2,95 @@
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
-    <title>Мій перший сайт на GitHub Pages</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
     <style>
-        body { font-family: Arial, sans-serif; text-align: center; padding: 50px; background: #e0f2fe; color: #0369a1; }
-        h1 { font-size: 2.5rem; }
-        p { font-size: 1.2rem; }
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+        header {
+            text-align: center;
+            font-weight: bold;
+        }
+        nav a {
+            margin-right: 18px;
+        }
+        .quote {
+            text-align: center;
+            font-style: italic;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        td {
+            border: 1px solid #000000;
+            vertical-align: top;
+        }
+        .photo-cell {
+            width: 35%;
+            text-align: center;
+        }
+        .photo-cell img {
+            width: 100%;
+            max-width: 260px;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+        .info-list {
+            list-style: none;
+            margin: 0;
+        }
+        footer {
+            text-align: center;
+        }
     </style>
 </head>
 <body>
-    <h1>Привіт, світ! 🚀</h1>
-    <p>Мій сайт успішно опубліковано на GitHub Pages!</p>
+
+    <header>
+        Portfolio
+    </header>
+
+    <div class="container">
+        <nav>
+            <a href="#main">Main</a>
+            <a href="#projects">Projects</a>
+            <a href="#contacts">Contacts</a>
+        </nav>
+
+        <div class="quote">
+            "Щоб жити щасливо, треба жити таємно."
+        </div>
+
+        <table id="main">
+            <tr>
+                <td class="photo-cell">
+                    <img src="IMG_2340.PNG" alt="Моє фото">
+                </td>
+                <td>
+                    <b>Інформація:</b>
+                    <ol class="info-list">
+                        <li>Ім'я: Костюк Денис</li>
+                        <li>Дата народження: 25.12.2009</li>
+                        <li>Місце навчання: Ніжинський міський ліцей</li>
+                        <li>Клас: 11</li>
+                        <li>Інтереси: Мотоцикли, спорт, програмування</li>
+                    </ol>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <footer id="contacts">
+        2026 owner
+    </footer>
+
 </body>
 </html>
