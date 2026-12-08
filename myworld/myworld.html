@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Проєкти — Костюк Денис</title>
+    <title>Мій світ — Костюк Денис</title>
     <style>
         :root {
             color-scheme: light;
@@ -86,75 +86,25 @@
             text-decoration: underline;
         }
 
-        .page-intro {
-            margin: 0 0 1.25rem;
-            padding: 0.75rem 1rem;
-            border: 1px solid #93c5fd;
-            border-radius: 0.5rem;
-            background: #dbeafe;
-            color: var(--primary);
-            text-align: center;
-        }
-
-        .projects-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-            gap: 1rem;
-        }
-
-        .project-card {
-            display: flex;
-            flex-direction: column;
-            padding: 1rem;
+        .story-card {
+            padding: 1.5rem;
             border: 1px solid #cbd5e1;
             border-radius: 0.5rem;
             background: var(--surface);
+            line-height: 1.7;
         }
 
-        .project-card h2 {
-            margin: 0 0 0.5rem;
-            font-size: 1.2rem;
+        .story-card h2 {
+            margin-top: 0;
             color: var(--primary);
         }
 
-        .project-card p {
+        .story-card p {
             margin: 0 0 1rem;
-            line-height: 1.6;
-            flex: 1;
         }
 
-        .tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.4rem;
-            margin-bottom: 1rem;
-            padding: 0;
-            list-style: none;
-        }
-
-        .tags li {
-            padding: 0.2rem 0.6rem;
-            border-radius: 0.25rem;
-            background: #eef2f6;
-            color: var(--primary);
-            font-size: 0.85rem;
-            font-weight: bold;
-        }
-
-        .project-link {
-            align-self: flex-start;
-            padding: 0.5rem 0.9rem;
-            border-radius: 0.375rem;
-            background: var(--primary);
-            color: #fff;
-            font-size: 0.9rem;
-            font-weight: bold;
-            text-decoration: none;
-        }
-
-        .project-link:hover,
-        .project-link:focus-visible {
-            background: var(--accent);
+        .story-card p:last-child {
+            margin-bottom: 0;
         }
 
         footer {
@@ -183,59 +133,25 @@
     <a class="skip-link" href="#main">Перейти до основного вмісту</a>
 
     <header>
-        <h1>Portfolio — Проєкти</h1>
+        <h1>Portfolio — Мій світ</h1>
     </header>
 
     <main id="main">
         <nav aria-label="Основна навігація">
             <a href="../index.html">Головна</a>
-            <a href="myworld/myworld.html" aria-current="page">Мій світ</a>
-            <a href="../contacts.html">Контакти</a>
+            <a href="myworld.html" aria-current="page">Мій світ</a>
+            <a href="../#contacts">Контакти</a>
         </nav>
 
-        <p class="page-intro">
-            Мої навчальні роботи, дослідження та власні розробки.
-        </p>
-
-        <section class="projects-grid" aria-label="Список проєктів">
-            <article class="project-card">
-                <h2>Особистий сайт-портфоліо</h2>
-                <p>
-                    Адаптивна вебсторінка з інформацією про мене, створена з дотриманням правил доступності та семантичної верстки.
-                </p>
-                <ul class="tags">
-                    <li>HTML5</li>
-                    <li>CSS3</li>
-                    <li>Адаптивність</li>
-                </ul>
-                <a class="project-link" href="index.html">Переглянути</a>
-            </article>
-
-            <article class="project-card">
-                <h2>Дослідження з природничих наук</h2>
-                <p>
-                    Навчальний проєкт для ліцею: аналіз екологічного стану водойм рідного краю та презентація результатів.
-                </p>
-                <ul class="tags">
-                    <li>Біологія</li>
-                    <li>Хімія</li>
-                    <li>Дослідження</li>
-                </ul>
-                <a class="project-link" href="#contacts">Детальніше</a>
-            </article>
-
-            <article class="project-card">
-                <h2>Словник для вивчення мов</h2>
-                <p>
-                    Добірка карток та корисних фраз для щоденної практики іноземної мови й підготовки до мовних конкурсів.
-                </p>
-                <ul class="tags">
-                    <li>Іноземні мови</li>
-                    <li>Саморозвиток</li>
-                </ul>
-                <a class="project-link" href="#contacts">Детальніше</a>
-            </article>
-        </section>
+        <article class="story-card">
+            <h2>Спорт і вільний час</h2>
+            <p>
+                У вільний від навчання час я намагаюся не сидіти на місці. Одне з моїх головних захоплень — тренування у спортивному залі. Для мене зал — це не просто фізичні навантаження, а спосіб перезавантажити голову після уроків, загартувати характер і постійно ставати сильнішим. Мені подобається відчувати прогрес від кожного тренування та тримати себе в хорошій формі.
+            </p>
+            <p>
+                Не менш важливою частиною мого життя є спілкування з друзями. Коли з’являється вільна година, ми любимо просто вийти прогулятися містом, обговорити останні новини, посміятися та відпочити від щоденної метушні. Такі моменти дають заряд енергії та нагадують, що найкращий відпочинок — це рух і хороша компанія поруч.
+            </p>
+        </article>
     </main>
 
     <footer id="contacts">
@@ -243,4 +159,3 @@
     </footer>
 </body>
 </html>
-
